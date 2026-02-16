@@ -1,0 +1,53 @@
+# Website Asset Editor - Internationalization File
+# Copyright (C) 2026 NTUST Carbon Technology Lab
+# Wang, Zheng=Jie <axisflow@hotmail.com>, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"POT-Creation-Date: 2026-02-16 20:42+0800\n"
+"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
+"Language-Team: Axisflow <axisflow@hotmail.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+
+
+
+#: app.py:42
+msgid "Loading localization"
+msgstr "Loading localization"
+
+#: app.py:52
+msgid "Checking Git installation"
+msgstr "Checking Git installation"
+
+#: app.py:58
+msgid "Git Not Found"
+msgstr "Git Not Found"
+
+#: app.py:59
+msgid "Git is not installed on your system. Please install Git to use this application."
+msgstr "Git is not installed on your system. Please install Git to use this application."
+
+#: app.py:60
+msgid "Would you like to open the Git installation guide?"
+msgstr "Would you like to open the Git installation guide?"
+
+#: app.py:66
+msgid "Exiting application"
+msgstr "Exiting application"
+
+#: app.py:71
+msgid "Starting application"
+msgstr "Starting application"
+
+#: app.py:75
+msgid "Waiting"
+msgstr "Waiting"
+
+#: app.py:78
+msgid "Done"
+msgstr "Done"

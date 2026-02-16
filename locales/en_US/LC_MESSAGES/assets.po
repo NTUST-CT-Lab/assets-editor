@@ -1,0 +1,385 @@
+# Website Asset Editor - Internationalization File
+# Copyright (C) 2026 NTUST Carbon Technology Lab
+# Wang, Zheng=Jie <axisflow@hotmail.com>, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"POT-Creation-Date: 2026-02-16 20:42+0800\n"
+"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
+"Language-Team: Axisflow <axisflow@hotmail.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+
+
+
+#: src/__editor_setup.py:25 src/__editor_setup.py:186
+#: src/__editor_setup.py:219 src/__editor_setup.py:228
+#: src/__editor_setup.py:248 src/__editor_setup.py:251
+#: src/__editor_setup.py:267 src/__editor_setup.py:271
+#: src/__editor_setup.py:357 src/__editor_setup.py:372
+#: src/__editor_setup.py:441 src/__editor_setup.py:449
+#: src/__editor_setup.py:462
+msgid "Title"
+msgstr "Title"
+
+#: src/__editor_setup.py:26 src/__editor_setup.py:220
+msgid "Content"
+msgstr "Content"
+
+#: src/__editor_setup.py:31 src/__editor_setup.py:277
+msgid "Image"
+msgstr "Image"
+
+#: src/__editor_setup.py:37 src/__editor_setup.py:208
+#: src/__editor_setup.py:233 src/__editor_setup.py:256
+msgid "Carousel"
+msgstr "Carousel"
+
+#: src/__editor_setup.py:60 src/__editor_setup.py:70 src/__editor_setup.py:85
+#: src/__editor_setup.py:98 src/__editor_setup.py:412
+#: src/__editor_setup.py:466
+msgid "Name"
+msgstr "Name"
+
+#: src/__editor_setup.py:61
+msgid "Name (Main Language)"
+msgstr "Name (Main Language)"
+
+#: src/__editor_setup.py:62
+msgid "Name (Sub Language)"
+msgstr "Name (Sub Language)"
+
+#: src/__editor_setup.py:63 src/__editor_setup.py:113
+#: src/__editor_setup.py:272
+msgid "Description"
+msgstr "Description"
+
+#: src/__editor_setup.py:64 src/__editor_setup.py:77 src/__editor_setup.py:128
+msgid "Phone"
+msgstr "Phone"
+
+#: src/__editor_setup.py:65 src/__editor_setup.py:129
+#: src/__editor_setup.py:165
+msgid "Email"
+msgstr "Email"
+
+#: src/__editor_setup.py:66 src/__editor_setup.py:130
+msgid "Location"
+msgstr "Location"
+
+#: src/__editor_setup.py:67
+msgid "Access Time"
+msgstr "Access Time"
+
+#: src/__editor_setup.py:74 src/__editor_setup.py:89 src/__editor_setup.py:102
+msgid "Website"
+msgstr "Website"
+
+#: src/__editor_setup.py:76
+msgid "Address"
+msgstr "Address"
+
+#: src/__editor_setup.py:80
+msgid "University"
+msgstr "University"
+
+#: src/__editor_setup.py:93
+msgid "College"
+msgstr "College"
+
+#: src/__editor_setup.py:106 src/__editor_setup.py:117
+#: src/__editor_setup.py:332
+msgid "Department"
+msgstr "Department"
+
+#: src/__editor_setup.py:109
+msgid "College & Department Name"
+msgstr "College & Department Name"
+
+#: src/__editor_setup.py:112
+msgid "PI Name"
+msgstr "PI Name"
+
+#: src/__editor_setup.py:114 src/__editor_setup.py:302
+msgid "PI Title"
+msgstr "PI Title"
+
+#: src/__editor_setup.py:115
+msgid "Name & Title"
+msgstr "Name & Title"
+
+#: src/__editor_setup.py:116 src/__editor_setup.py:331
+msgid "Company"
+msgstr "Company"
+
+#: src/__editor_setup.py:118
+msgid "Company & Department Name"
+msgstr "Company & Department Name"
+
+#: src/__editor_setup.py:119
+msgid "Team"
+msgstr "Team"
+
+#: src/__editor_setup.py:124 src/__editor_setup.py:161
+msgid "Headshot"
+msgstr "Headshot"
+
+#: src/__editor_setup.py:134
+msgid "Location Website"
+msgstr "Location Website"
+
+#: src/__editor_setup.py:139 src/__editor_setup.py:407
+msgid "Google Scholar"
+msgstr "Google Scholar"
+
+#: src/__editor_setup.py:143 src/__editor_setup.py:353
+msgid "Principal Investigator"
+msgstr "Principal Investigator"
+
+#: src/__editor_setup.py:149
+msgid "Member Name"
+msgstr "Member Name"
+
+#: src/__editor_setup.py:152
+msgid "Member Title"
+msgstr "Member Title"
+
+#: src/__editor_setup.py:155
+msgid "Titles"
+msgstr "Titles"
+
+#: src/__editor_setup.py:166
+msgid "Email (School)"
+msgstr "Email (School)"
+
+#: src/__editor_setup.py:167
+msgid "Research"
+msgstr "Research"
+
+#: src/__editor_setup.py:168
+msgid "Bio"
+msgstr "Bio"
+
+#: src/__editor_setup.py:171
+msgid "Member"
+msgstr "Member"
+
+#: src/__editor_setup.py:175
+msgid "Members"
+msgstr "Members"
+
+#: src/__editor_setup.py:181
+msgid "Lab Info"
+msgstr "Lab Info"
+
+#: src/__editor_setup.py:190 src/__editor_setup.py:474
+msgid "Link"
+msgstr "Link"
+
+#: src/__editor_setup.py:194
+msgid "Navigation Item"
+msgstr "Navigation Item"
+
+#: src/__editor_setup.py:198
+msgid "Navigation Menu"
+msgstr "Navigation Menu"
+
+#: src/__editor_setup.py:214
+msgid "Hero Section"
+msgstr "Hero Section"
+
+#: src/__editor_setup.py:223 src/__editor_setup.py:291
+msgid "Introduction Section"
+msgstr "Introduction Section"
+
+#: src/__editor_setup.py:239
+msgid "Activity Section"
+msgstr "Activity Section"
+
+#: src/__editor_setup.py:244
+msgid "Home Page"
+msgstr "Home Page"
+
+#: src/__editor_setup.py:262
+msgid "Slideshow Section"
+msgstr "Slideshow Section"
+
+#: src/__editor_setup.py:283
+msgid "Equipment"
+msgstr "Equipment"
+
+#: src/__editor_setup.py:287
+msgid "Equipment List"
+msgstr "Equipment List"
+
+#: src/__editor_setup.py:296
+msgid "Equipment Page"
+msgstr "Equipment Page"
+
+#: src/__editor_setup.py:305
+msgid "Education Title"
+msgstr "Education Title"
+
+#: src/__editor_setup.py:309
+msgid "Degree"
+msgstr "Degree"
+
+#: src/__editor_setup.py:310
+msgid "Field"
+msgstr "Field"
+
+#: src/__editor_setup.py:311
+msgid "Institution"
+msgstr "Institution"
+
+#: src/__editor_setup.py:312
+msgid "Field & Degree Name"
+msgstr "Field & Degree Name"
+
+#: src/__editor_setup.py:315 src/__editor_setup.py:323
+msgid "Education"
+msgstr "Education"
+
+#: src/__editor_setup.py:319
+msgid "Education List"
+msgstr "Education List"
+
+#: src/__editor_setup.py:327
+msgid "Work Title"
+msgstr "Work Title"
+
+#: src/__editor_setup.py:333
+msgid "Position"
+msgstr "Position"
+
+#: src/__editor_setup.py:334
+msgid "Duration"
+msgstr "Duration"
+
+#: src/__editor_setup.py:337 src/__editor_setup.py:345
+msgid "Work Experience"
+msgstr "Work Experience"
+
+#: src/__editor_setup.py:341
+msgid "Work Experience List"
+msgstr "Work Experience List"
+
+#: src/__editor_setup.py:349
+msgid "Bio Section"
+msgstr "Bio Section"
+
+#: src/__editor_setup.py:360 src/__editor_setup.py:375
+msgid "All"
+msgstr "All"
+
+#: src/__editor_setup.py:363 src/__editor_setup.py:382
+msgid "Filter"
+msgstr "Filter"
+
+#: src/__editor_setup.py:368
+msgid "Members Page"
+msgstr "Members Page"
+
+#: src/__editor_setup.py:376
+msgid "Keyword"
+msgstr "Keyword"
+
+#: src/__editor_setup.py:377
+msgid "Placeholder"
+msgstr "Placeholder"
+
+#: src/__editor_setup.py:378 src/__editor_setup.py:396
+msgid "Year"
+msgstr "Year"
+
+#: src/__editor_setup.py:379 src/__editor_setup.py:419
+msgid "Tag"
+msgstr "Tag"
+
+#: src/__editor_setup.py:388
+msgid "Paper Title"
+msgstr "Paper Title"
+
+#: src/__editor_setup.py:390
+msgid "Author"
+msgstr "Author"
+
+#: src/__editor_setup.py:392
+msgid "Authors"
+msgstr "Authors"
+
+#: src/__editor_setup.py:394
+msgid "Journal"
+msgstr "Journal"
+
+#: src/__editor_setup.py:395
+msgid "Month"
+msgstr "Month"
+
+#: src/__editor_setup.py:397
+msgid "Volume"
+msgstr "Volume"
+
+#: src/__editor_setup.py:398
+msgid "Pages"
+msgstr "Pages"
+
+#: src/__editor_setup.py:402
+msgid "Paper Link"
+msgstr "Paper Link"
+
+#: src/__editor_setup.py:414
+msgid "Color"
+msgstr "Color"
+
+#: src/__editor_setup.py:423
+msgid "Tags"
+msgstr "Tags"
+
+#: src/__editor_setup.py:427
+msgid "Publication"
+msgstr "Publication"
+
+#: src/__editor_setup.py:431
+msgid "Publication List"
+msgstr "Publication List"
+
+#: src/__editor_setup.py:435
+msgid "Publications Page"
+msgstr "Publications Page"
+
+#: src/__editor_setup.py:444
+msgid "Contact Info"
+msgstr "Contact Info"
+
+#: src/__editor_setup.py:453
+msgid "GitHub"
+msgstr "GitHub"
+
+#: src/__editor_setup.py:457
+msgid "Social Media"
+msgstr "Social Media"
+
+#: src/__editor_setup.py:470
+msgid "URL"
+msgstr "URL"
+
+#: src/__editor_setup.py:478
+msgid "Links"
+msgstr "Links"
+
+#: src/__editor_setup.py:482
+msgid "Useful Links"
+msgstr "Useful Links"
+
+#: src/__editor_setup.py:487
+msgid "Footer"
+msgstr "Footer"
+
+#: src/__editor_setup.py:489
+msgid "Copyright"
+msgstr "Copyright"

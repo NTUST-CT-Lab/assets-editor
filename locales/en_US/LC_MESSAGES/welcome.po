@@ -1,0 +1,105 @@
+# Website Asset Editor - Internationalization File
+# Copyright (C) 2026 NTUST Carbon Technology Lab
+# Wang, Zheng=Jie <axisflow@hotmail.com>, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"POT-Creation-Date: 2026-02-16 20:42+0800\n"
+"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
+"Language-Team: Axisflow <axisflow@hotmail.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+
+
+
+#: src/welcome.py:34
+msgid "Initial Setup"
+msgstr "Initial Setup"
+
+#: src/welcome.py:53
+msgid "Welcome to NTUST CT Lab Asset Editor!"
+msgstr "Welcome to NTUST CT Lab Asset Editor!"
+
+#: src/welcome.py:58
+msgid "Display Language: "
+msgstr "Display Language:"
+
+#: src/welcome.py:75
+msgid "Clone Project From: "
+msgstr "Clone Project From:"
+
+#: src/welcome.py:82
+msgid "Clone Project To: "
+msgstr "Clone Project To:"
+
+#: src/welcome.py:87
+msgid "Committer Email: "
+msgstr "Committer Email:"
+
+#: src/welcome.py:94
+msgid "Committer Name: "
+msgstr "Committer Name:"
+
+#: src/welcome.py:100
+msgid "Open"
+msgstr "Open"
+
+#: src/welcome.py:134 src/welcome.py:142
+msgid "Clone Failed"
+msgstr "Clone Failed"
+
+#: src/welcome.py:135
+msgid "Failed to clone the repository. Please check the URL and your network connection."
+msgstr "Failed to clone the repository. Please check the URL and your network connection."
+
+#: src/welcome.py:142
+msgid "Failed to clone the repository."
+msgstr "Failed to clone the repository."
+
+#: src/welcome.py:168
+msgid "No Repository URL"
+msgstr "No Repository URL"
+
+#: src/welcome.py:168
+msgid "Please enter a repository URL first."
+msgstr "Please enter a repository URL first."
+
+#: src/welcome.py:173
+msgid "No Project Location"
+msgstr "No Project Location"
+
+#: src/welcome.py:173
+msgid "Please enter a project location first."
+msgstr "Please enter a project location first."
+
+#: src/welcome.py:178
+msgid "No Committer Email"
+msgstr "No Committer Email"
+
+#: src/welcome.py:178
+msgid "Please enter a committer email first."
+msgstr "Please enter a committer email first."
+
+#: src/welcome.py:183
+msgid "No Committer Name"
+msgstr "No Committer Name"
+
+#: src/welcome.py:183
+msgid "Please enter a committer name first."
+msgstr "Please enter a committer name first."
+
+#: src/welcome.py:193
+msgid "Cloning repository..."
+msgstr "Cloning repository..."
+
+#: src/welcome.py:205
+msgid "Invalid Project Location"
+msgstr "Invalid Project Location"
+
+#: src/welcome.py:206
+msgid "The specified project location does not contain a valid Git repository with the specified remote URL."
+msgstr "The specified project location does not contain a valid Git repository with the specified remote URL."

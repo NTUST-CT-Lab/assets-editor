@@ -1,0 +1,197 @@
+# Website Asset Editor - Internationalization File
+# Copyright (C) 2026 NTUST Carbon Technology Lab
+# Wang, Zheng=Jie <axisflow@hotmail.com>, 2026
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: 1.0\n"
+"POT-Creation-Date: 2026-02-16 20:42+0800\n"
+"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
+"Language-Team: Axisflow <axisflow@hotmail.com>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+
+
+
+#: src/asset_editor.py:28
+msgid "Add"
+msgstr "Add"
+
+#: src/asset_editor.py:31
+msgid "Remove"
+msgstr "Remove"
+
+msgid "Image Manager"
+msgstr "Image Manager"
+
+#: src/asset_editor.py:34
+msgid "Select Image"
+msgstr "Select Image"
+
+#: src/asset_editor.py:34
+msgid "Select Image for"
+msgstr "Select Image for"
+
+#: src/asset_editor.py:37
+msgid "Subfolder (optional):"
+msgstr "Subfolder (optional):"
+
+#: src/asset_editor.py:41
+msgid "Allowed Images (*)"
+msgstr "Images (*.png *.jpg *.jpeg *.bmp *.gif)"
+
+#: src/asset_editor.py:43
+msgid "All Images (*)"
+msgstr "All Files (*)"
+
+#: src/asset_editor.py:46
+msgid "(no image)"
+msgstr "(no image)"
+
+#: src/asset_editor.py:108
+msgid "Save"
+msgstr "Save"
+
+#: src/asset_editor.py:112
+msgid "Undo"
+msgstr "Undo"
+
+#: src/asset_editor.py:116
+msgid "Redo"
+msgstr "Redo"
+
+#: src/asset_editor.py:128
+msgid "Asset Editor"
+msgstr "Asset Editor"
+
+#: src/asset_editor.py:139
+msgid "No Project"
+msgstr "No Project"
+
+#: src/asset_editor.py:153 src/asset_editor.py:163
+msgid "Select Project"
+msgstr "Select Project"
+
+#: src/asset_editor.py:164 src/asset_editor.py:281
+msgid "New Project"
+msgstr "New Project"
+
+#: src/asset_editor.py:209 src/asset_editor.py:217 src/asset_editor.py:224
+msgid "Git Error"
+msgstr "Git Error"
+
+#: src/asset_editor.py:210
+msgid ""
+"An error occurred while executing git:\n"
+msgstr "An error occurred while executing git:\n"
+
+#: src/asset_editor.py:218
+msgid "Git command finished with errors. Exit code: "
+msgstr "Git command finished with errors. Exit code: "
+
+#: src/asset_editor.py:225
+msgid "An error occurred while executing git command: "
+msgstr "An error occurred while executing git command: "
+
+#: src/asset_editor.py:246
+msgid "Checking for unsaved changes..."
+msgstr "Checking for unsaved changes..."
+
+#: src/asset_editor.py:249
+msgid "Unsaved Changes"
+msgstr "Unsaved Changes"
+
+#: src/asset_editor.py:250
+msgid "You have unsaved changes. Do you want to save before next step?"
+msgstr "You have unsaved changes. Do you want to save before next step?"
+
+#: src/asset_editor.py:265
+msgid "Resetting project..."
+msgstr "Resetting project..."
+
+#: src/asset_editor.py:278
+msgid "Creating new project..."
+msgstr "Creating new project..."
+
+#: src/asset_editor.py:281
+msgid "Enter new project name:"
+msgstr "Enter new project name:"
+
+#: src/asset_editor.py:309
+msgid "Opening project: "
+msgstr "Opening project: "
+
+#: src/asset_editor.py:329
+msgid "Unreferenced Resources"
+msgstr "Unreferenced Resources"
+
+#: src/asset_editor.py:330
+msgid "The following resources are not referenced by any assets:"
+msgstr "The following resources are not referenced by any assets:"
+
+#: src/asset_editor.py:331 src/asset_editor.py:360
+msgid "Do you want to remove them?"
+msgstr "Do you want to remove them?"
+
+#: src/asset_editor.py:337
+msgid "Removing resource: "
+msgstr "Removing resource: "
+
+#: src/asset_editor.py:358
+msgid "Unmanaged Resources"
+msgstr "Unmanaged Resources"
+
+#: src/asset_editor.py:359
+msgid "The following files under the assets directory are not managed by the resource manager:"
+msgstr "The following files under the assets directory are not managed by the resource manager:"
+
+#: src/asset_editor.py:366
+msgid "Removing file: "
+msgstr "Removing file: "
+
+#: src/asset_editor.py:381
+msgid "Saving project..."
+msgstr "Saving project..."
+
+#: src/asset_editor.py:383
+msgid "Checking resources..."
+msgstr "Checking resources..."
+
+#: src/asset_editor.py:385
+msgid "Checking unreferenced resources..."
+msgstr "Checking unreferenced resources..."
+
+#: src/asset_editor.py:389
+msgid "Uploading to remote repo..."
+msgstr "Uploading to remote repo..."
+
+#: src/asset_editor.py:414
+msgid "Unsaved Project*"
+msgstr "Unsaved Project*"
+
+#: src/asset_editor.py:418
+msgid "Committing changes..."
+msgstr "Committing changes..."
+
+#: src/asset_editor.py:440
+msgid "Undoing changes..."
+msgstr "Undoing changes..."
+
+#: src/asset_editor.py:443
+msgid "There are no states to undo."
+msgstr "There are no states to undo."
+
+#: src/asset_editor.py:443 src/asset_editor.py:461
+msgid "No States"
+msgstr "No States"
+
+#: src/asset_editor.py:458
+msgid "Redoing changes..."
+msgstr "Redoing changes..."
+
+#: src/asset_editor.py:461
+msgid "There are no states to redo."
+msgstr "There are no states to redo."
