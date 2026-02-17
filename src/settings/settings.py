@@ -1,18 +1,18 @@
-from typing import Any, Optional, Iterable, Mapping, TypeVar
+from typing import (Iterable, Mapping, )
 import random
 import pathlib
 import gettext
 import os
 
-from PySide6.QtCore import QLocale, QStandardPaths, QSettings, QProcess
+from PySide6.QtCore import QLocale, QStandardPaths, QSettings
 
+
+__version__ = "1.1.0.0"
 
 from .git import *
 
-T = TypeVar("T", )
-
 def get_settings():
-    s = QSettings(QSettings.Scope.UserScope, "NTUST-CT-Lab", "Assets Editor")
+    s = QSettings(QSettings.Scope.UserScope, "NTUST-CT-Lab", "Asset Editor")
     return s
 
 def get_setting(group: str, key: str, default: T = None) -> T | Any:
@@ -27,38 +27,6 @@ def set_setting(group: str, key: str, value: Any):
     s.beginGroup(group)
     s.setValue(key, value)
     s.endGroup()
-
-def get_git_config(key: str, dirPath: Optional[str], default: T = None) -> T | str:
-    process = QProcess()
-    process.setProgram("git")
-    args = ["config", key]
-    if dirPath:
-        args.insert(1, f"--file={dirPath}/.git/config")
-    else:
-        args.insert(1, "--global")
-    process.setArguments(args)
-    process.start()
-    process.waitForFinished()
-    output = process.readAllStandardOutput().data()
-    if isinstance(output, bytes | bytearray):
-        output = output.decode("utf-8")
-    else:
-        output = str(output)
-    if output.strip():
-        return output.strip()
-    return default
-
-def set_git_config(key: str, value: Any, dirPath: Optional[str]=None):
-    process = QProcess()
-    process.setProgram("git")
-    args = ["config", key, str(value)]
-    if dirPath:
-        args.insert(1, f"--file={dirPath}/.git/config")
-    else:
-        args.insert(1, "--global")
-    process.setArguments(args)
-    process.start()
-    process.waitForFinished()
 
 def get_available_localizations() -> Iterable[Any]:
     v = get_setting(

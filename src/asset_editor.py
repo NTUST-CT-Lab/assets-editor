@@ -1,4 +1,4 @@
-from typing import (Optional, )
+from typing import (Optional, Iterable, Any, )
 import os, time
 from pathlib import (Path, )
  
@@ -34,10 +34,10 @@ class AEImagePickerTranslation(ImagePickerTranslation):
         return _("Image Manager")
     
     def dialogTitle(self, labelText: Optional[str]) -> str:
-        return f"{_('Select Image for')} {labelText}" if labelText else _("Select Image")
+        return _('Select Image for %l').replace('%l', labelText) if labelText else _("Select Image")
     
     def subFolderLabel(self) -> str:
-        return _("Subfolder (optional):")
+        return _("Subfolder (optional): ")
     
     def imageFilter(self, extensions: Optional[Iterable[str]]) -> str:
         if extensions:
@@ -402,6 +402,11 @@ class AssetEditorWindow(QMainWindow):
                 self.__undoStack.clear()
                 self.__currState = "main"
                 self.__redoStack.clear()
+
+                QMessageBox.information(
+                    self, _("Save Successful"),
+                    _("Project saved and changes pushed to remote repository successfully.\r\nYou will be able to see the changes of website after a few minutes.")
+                )
                 self.__progressBar.setVisible(False)
 
     @Slot()

@@ -4,9 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: 1.0\n"
-"POT-Creation-Date: 2026-02-16 20:42+0800\n"
-"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Project-Id-Version: 1.1.0\n"
+"POT-Creation-Date: 2026-02-17 12:23+0800\n"
+"PO-Revision-Date: 2026-02-17 12:35+0800\n"
 "Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
 "Language-Team: Axisflow <axisflow@hotmail.com>\n"
 "MIME-Version: 1.0\n"
@@ -24,174 +24,185 @@ msgstr "Add"
 msgid "Remove"
 msgstr "Remove"
 
+#: src/asset_editor.py:34
 msgid "Image Manager"
 msgstr "Image Manager"
 
-#: src/asset_editor.py:34
+#: src/asset_editor.py:37
 msgid "Select Image"
 msgstr "Select Image"
 
-#: src/asset_editor.py:34
-msgid "Select Image for"
-msgstr "Select Image for"
-
 #: src/asset_editor.py:37
-msgid "Subfolder (optional):"
-msgstr "Subfolder (optional):"
+msgid "Select Image for %l"
+msgstr "Select Image for %l"
 
-#: src/asset_editor.py:41
+#: src/asset_editor.py:40
+msgid "Subfolder (optional): "
+msgstr "Subfolder (optional): "
+
+#: src/asset_editor.py:44
 msgid "Allowed Images (*)"
-msgstr "Images (*.png *.jpg *.jpeg *.bmp *.gif)"
-
-#: src/asset_editor.py:43
-msgid "All Images (*)"
-msgstr "All Files (*)"
+msgstr "Allowed Images (*)"
 
 #: src/asset_editor.py:46
+msgid "All Images (*)"
+msgstr "All Images (*)"
+
+#: src/asset_editor.py:49
 msgid "(no image)"
 msgstr "(no image)"
 
-#: src/asset_editor.py:108
+#: src/asset_editor.py:111
 msgid "Save"
 msgstr "Save"
 
-#: src/asset_editor.py:112
+#: src/asset_editor.py:115
 msgid "Undo"
 msgstr "Undo"
 
-#: src/asset_editor.py:116
+#: src/asset_editor.py:119
 msgid "Redo"
 msgstr "Redo"
 
-#: src/asset_editor.py:128
+#: src/asset_editor.py:131
 msgid "Asset Editor"
 msgstr "Asset Editor"
 
-#: src/asset_editor.py:139
+#: src/asset_editor.py:142
 msgid "No Project"
 msgstr "No Project"
 
-#: src/asset_editor.py:153 src/asset_editor.py:163
+#: src/asset_editor.py:156 src/asset_editor.py:166
 msgid "Select Project"
 msgstr "Select Project"
 
-#: src/asset_editor.py:164 src/asset_editor.py:281
+#: src/asset_editor.py:167 src/asset_editor.py:284
 msgid "New Project"
 msgstr "New Project"
 
-#: src/asset_editor.py:209 src/asset_editor.py:217 src/asset_editor.py:224
+#: src/asset_editor.py:212 src/asset_editor.py:220 src/asset_editor.py:227
 msgid "Git Error"
 msgstr "Git Error"
 
-#: src/asset_editor.py:210
+#: src/asset_editor.py:213
 msgid ""
 "An error occurred while executing git:\n"
 msgstr "An error occurred while executing git:\n"
 
-#: src/asset_editor.py:218
+#: src/asset_editor.py:221
 msgid "Git command finished with errors. Exit code: "
 msgstr "Git command finished with errors. Exit code: "
 
-#: src/asset_editor.py:225
+#: src/asset_editor.py:228
 msgid "An error occurred while executing git command: "
 msgstr "An error occurred while executing git command: "
 
-#: src/asset_editor.py:246
+#: src/asset_editor.py:249
 msgid "Checking for unsaved changes..."
 msgstr "Checking for unsaved changes..."
 
-#: src/asset_editor.py:249
+#: src/asset_editor.py:252
 msgid "Unsaved Changes"
 msgstr "Unsaved Changes"
 
-#: src/asset_editor.py:250
+#: src/asset_editor.py:253
 msgid "You have unsaved changes. Do you want to save before next step?"
 msgstr "You have unsaved changes. Do you want to save before next step?"
 
-#: src/asset_editor.py:265
+#: src/asset_editor.py:268
 msgid "Resetting project..."
 msgstr "Resetting project..."
 
-#: src/asset_editor.py:278
+#: src/asset_editor.py:281
 msgid "Creating new project..."
 msgstr "Creating new project..."
 
-#: src/asset_editor.py:281
+#: src/asset_editor.py:284
 msgid "Enter new project name:"
 msgstr "Enter new project name:"
 
-#: src/asset_editor.py:309
+#: src/asset_editor.py:312
 msgid "Opening project: "
 msgstr "Opening project: "
 
-#: src/asset_editor.py:329
+#: src/asset_editor.py:332
 msgid "Unreferenced Resources"
 msgstr "Unreferenced Resources"
 
-#: src/asset_editor.py:330
+#: src/asset_editor.py:333
 msgid "The following resources are not referenced by any assets:"
 msgstr "The following resources are not referenced by any assets:"
 
-#: src/asset_editor.py:331 src/asset_editor.py:360
+#: src/asset_editor.py:334 src/asset_editor.py:363
 msgid "Do you want to remove them?"
 msgstr "Do you want to remove them?"
 
-#: src/asset_editor.py:337
+#: src/asset_editor.py:340
 msgid "Removing resource: "
 msgstr "Removing resource: "
 
-#: src/asset_editor.py:358
+#: src/asset_editor.py:361
 msgid "Unmanaged Resources"
 msgstr "Unmanaged Resources"
 
-#: src/asset_editor.py:359
+#: src/asset_editor.py:362
 msgid "The following files under the assets directory are not managed by the resource manager:"
 msgstr "The following files under the assets directory are not managed by the resource manager:"
 
-#: src/asset_editor.py:366
+#: src/asset_editor.py:369
 msgid "Removing file: "
 msgstr "Removing file: "
 
-#: src/asset_editor.py:381
+#: src/asset_editor.py:384
 msgid "Saving project..."
 msgstr "Saving project..."
 
-#: src/asset_editor.py:383
+#: src/asset_editor.py:386
 msgid "Checking resources..."
 msgstr "Checking resources..."
 
-#: src/asset_editor.py:385
+#: src/asset_editor.py:388
 msgid "Checking unreferenced resources..."
 msgstr "Checking unreferenced resources..."
 
-#: src/asset_editor.py:389
+#: src/asset_editor.py:392
 msgid "Uploading to remote repo..."
 msgstr "Uploading to remote repo..."
 
-#: src/asset_editor.py:414
+#: src/asset_editor.py:407
+msgid "Save Successful"
+msgstr "Save Successful"
+
+#: src/asset_editor.py:408
+msgid ""
+"Project saved and changes pushed to remote repository successfully.\r\n"
+"You will be able to see the changes of website after a few minutes."
+msgstr "Project saved and changes pushed to remote repository successfully.\r\nYou will be able to see the changes of website after a few minutes."
+
+#: src/asset_editor.py:422
 msgid "Unsaved Project*"
 msgstr "Unsaved Project*"
 
-#: src/asset_editor.py:418
+#: src/asset_editor.py:426
 msgid "Committing changes..."
 msgstr "Committing changes..."
 
-#: src/asset_editor.py:440
+#: src/asset_editor.py:448
 msgid "Undoing changes..."
 msgstr "Undoing changes..."
 
-#: src/asset_editor.py:443
+#: src/asset_editor.py:451
 msgid "There are no states to undo."
 msgstr "There are no states to undo."
 
-#: src/asset_editor.py:443 src/asset_editor.py:461
+#: src/asset_editor.py:451 src/asset_editor.py:469
 msgid "No States"
 msgstr "No States"
 
-#: src/asset_editor.py:458
+#: src/asset_editor.py:466
 msgid "Redoing changes..."
 msgstr "Redoing changes..."
 
-#: src/asset_editor.py:461
+#: src/asset_editor.py:469
 msgid "There are no states to redo."
 msgstr "There are no states to redo."

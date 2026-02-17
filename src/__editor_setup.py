@@ -23,7 +23,7 @@ def setup_carousel_editor(
         lambda idx: VStringMappingPreviewableEditor(
             {
                 "title": StringEditor(parent, labelText=_("Title"), ),
-                "content": StringEditor(parent, labelText=_("Content"), ),
+                "description": StringEditor(parent, labelText=_("Description"), ),
                 "image": ImagePicker(
                     resourceManager,
                     imageExtensions,
@@ -223,6 +223,41 @@ def setup_editor(
                         labelText=_("Introduction Section"),
                         windowIcon=windowIcon,
                     ),
+                    "research": VStringMappingPreviewableEditor(
+                        {
+                            "title": StringEditor(parent, labelText=_("Title"), ),
+                            "list": ArrayEditor(
+                                lambda idx: VStringMappingPreviewableEditor(
+                                    {
+                                        "icon": StringEditor(parent, labelText=_("Icon"), ),
+                                        "icon_color": RGBAPicker(
+                                            parent, labelText=_("Icon Color"),
+                                            windowIcon=windowIcon,
+                                        ),
+                                        "title": StringEditor(parent, labelText=_("Title"), ),
+                                        "description": StringEditor(parent, labelText=_("Description"), ),
+                                        "tags": PreviewableArrayEditor(
+                                            lambda idx2: StringEditor(
+                                                parent,
+                                                labelText=_("Tag") + f" {idx2}",
+                                            ),
+                                            parent,
+                                            labelText=_("Tags"),
+                                            windowIcon=windowIcon,
+                                        ),
+                                    },
+                                    parent,
+                                    labelText=_("Research Item") + f" {idx}",
+                                    windowIcon=windowIcon,
+                                ),
+                                parent,
+                                labelText=_("Research List"),
+                            ),
+                        },
+                        parent,
+                        labelText=_("Research Section"),
+                        windowIcon=windowIcon,
+                    ),
                     "activities": VStringMappingPreviewableEditor(
                         {
                             "title": StringEditor(parent, labelText=_("Title"), ),
@@ -265,26 +300,13 @@ def setup_editor(
                     "introduction": VStringMappingPreviewableEditor(
                         {
                             "title": StringEditor(parent, labelText=_("Title"), ),
-                            "list": ArrayEditor(
-                                lambda idx: VStringMappingPreviewableEditor(
-                                    {
-                                        "title": StringEditor(parent, labelText=_("Title"), ),
-                                        "description": StringEditor(parent, labelText=_("Description"), ),
-                                        "image": ImagePicker(
-                                            resourceManager,
-                                            imageExtensions,
-                                            parent,
-                                            labelText=_("Image"),
-                                            windowIcon=windowIcon,
-                                            translation=imagePickerTranslation,
-                                        ),
-                                    },
-                                    parent,
-                                    labelText=_("Equipment") + f" {idx}",
-                                    windowIcon=windowIcon,
-                                ),
+                            "list": setup_carousel_editor(
+                                resourceManager,
+                                imagePickerTranslation,
                                 parent,
                                 labelText=_("Equipment List"),
+                                imageExtensions=imageExtensions,
+                                windowIcon=windowIcon,
                             ),
                         },
                         parent,
@@ -308,7 +330,7 @@ def setup_editor(
                                             {
                                                 "degree": StringEditor(parent, labelText=_("Degree"), ),
                                                 "field": StringEditor(parent, labelText=_("Field"), ),
-                                                "University": StringEditor(parent, labelText=_("Institution"), ),
+                                                "university": StringEditor(parent, labelText=_("Institution"), ),
                                                 "field_degree": StringEditor(parent, labelText=_("Field & Degree Name"), ),
                                             },
                                             parent,

@@ -4,9 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: 1.0\n"
-"POT-Creation-Date: 2026-02-16 20:42+0800\n"
-"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Project-Id-Version: 1.1.0\n"
+"POT-Creation-Date: 2026-02-17 12:23+0800\n"
+"PO-Revision-Date: 2026-02-17 12:35+0800\n"
 "Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
 "Language-Team: Axisflow <axisflow@hotmail.com>\n"
 "MIME-Version: 1.0\n"
@@ -15,33 +15,33 @@ msgstr ""
 "Generated-By: pygettext.py 1.5\n"
 
 
-
 #: src/__editor_setup.py:25 src/__editor_setup.py:186
 #: src/__editor_setup.py:219 src/__editor_setup.py:228
-#: src/__editor_setup.py:248 src/__editor_setup.py:251
-#: src/__editor_setup.py:267 src/__editor_setup.py:271
-#: src/__editor_setup.py:357 src/__editor_setup.py:372
-#: src/__editor_setup.py:441 src/__editor_setup.py:449
-#: src/__editor_setup.py:462
+#: src/__editor_setup.py:237 src/__editor_setup.py:263
+#: src/__editor_setup.py:283 src/__editor_setup.py:286
+#: src/__editor_setup.py:302 src/__editor_setup.py:380
+#: src/__editor_setup.py:395 src/__editor_setup.py:464
+#: src/__editor_setup.py:472 src/__editor_setup.py:485
 msgid "Title"
 msgstr "Title"
 
-#: src/__editor_setup.py:26 src/__editor_setup.py:220
-msgid "Content"
-msgstr "Content"
+#: src/__editor_setup.py:26 src/__editor_setup.py:63 src/__editor_setup.py:113
+#: src/__editor_setup.py:238
+msgid "Description"
+msgstr "Description"
 
-#: src/__editor_setup.py:31 src/__editor_setup.py:277
+#: src/__editor_setup.py:31
 msgid "Image"
 msgstr "Image"
 
 #: src/__editor_setup.py:37 src/__editor_setup.py:208
-#: src/__editor_setup.py:233 src/__editor_setup.py:256
+#: src/__editor_setup.py:268 src/__editor_setup.py:291
 msgid "Carousel"
 msgstr "Carousel"
 
 #: src/__editor_setup.py:60 src/__editor_setup.py:70 src/__editor_setup.py:85
-#: src/__editor_setup.py:98 src/__editor_setup.py:412
-#: src/__editor_setup.py:466
+#: src/__editor_setup.py:98 src/__editor_setup.py:435
+#: src/__editor_setup.py:489
 msgid "Name"
 msgstr "Name"
 
@@ -52,11 +52,6 @@ msgstr "Name (Main Language)"
 #: src/__editor_setup.py:62
 msgid "Name (Sub Language)"
 msgstr "Name (Sub Language)"
-
-#: src/__editor_setup.py:63 src/__editor_setup.py:113
-#: src/__editor_setup.py:272
-msgid "Description"
-msgstr "Description"
 
 #: src/__editor_setup.py:64 src/__editor_setup.py:77 src/__editor_setup.py:128
 msgid "Phone"
@@ -92,7 +87,7 @@ msgid "College"
 msgstr "College"
 
 #: src/__editor_setup.py:106 src/__editor_setup.py:117
-#: src/__editor_setup.py:332
+#: src/__editor_setup.py:354
 msgid "Department"
 msgstr "Department"
 
@@ -104,7 +99,7 @@ msgstr "College & Department Name"
 msgid "PI Name"
 msgstr "PI Name"
 
-#: src/__editor_setup.py:114 src/__editor_setup.py:302
+#: src/__editor_setup.py:114 src/__editor_setup.py:324
 msgid "PI Title"
 msgstr "PI Title"
 
@@ -112,7 +107,7 @@ msgstr "PI Title"
 msgid "Name & Title"
 msgstr "Name & Title"
 
-#: src/__editor_setup.py:116 src/__editor_setup.py:331
+#: src/__editor_setup.py:116 src/__editor_setup.py:353
 msgid "Company"
 msgstr "Company"
 
@@ -132,11 +127,11 @@ msgstr "Headshot"
 msgid "Location Website"
 msgstr "Location Website"
 
-#: src/__editor_setup.py:139 src/__editor_setup.py:407
+#: src/__editor_setup.py:139 src/__editor_setup.py:430
 msgid "Google Scholar"
 msgstr "Google Scholar"
 
-#: src/__editor_setup.py:143 src/__editor_setup.py:353
+#: src/__editor_setup.py:143 src/__editor_setup.py:376
 msgid "Principal Investigator"
 msgstr "Principal Investigator"
 
@@ -176,7 +171,7 @@ msgstr "Members"
 msgid "Lab Info"
 msgstr "Lab Info"
 
-#: src/__editor_setup.py:190 src/__editor_setup.py:474
+#: src/__editor_setup.py:190 src/__editor_setup.py:497
 msgid "Link"
 msgstr "Link"
 
@@ -192,194 +187,285 @@ msgstr "Navigation Menu"
 msgid "Hero Section"
 msgstr "Hero Section"
 
-#: src/__editor_setup.py:223 src/__editor_setup.py:291
+#: src/__editor_setup.py:220
+msgid "Content"
+msgstr "Content"
+
+#: src/__editor_setup.py:223 src/__editor_setup.py:313
 msgid "Introduction Section"
 msgstr "Introduction Section"
 
-#: src/__editor_setup.py:239
-msgid "Activity Section"
-msgstr "Activity Section"
+#: src/__editor_setup.py:232
+msgid "Icon"
+msgstr "Icon"
 
-#: src/__editor_setup.py:244
-msgid "Home Page"
-msgstr "Home Page"
+#: src/__editor_setup.py:234
+msgid "Icon Color"
+msgstr "Icon Color"
 
-#: src/__editor_setup.py:262
-msgid "Slideshow Section"
-msgstr "Slideshow Section"
-
-#: src/__editor_setup.py:283
-msgid "Equipment"
-msgstr "Equipment"
-
-#: src/__editor_setup.py:287
-msgid "Equipment List"
-msgstr "Equipment List"
-
-#: src/__editor_setup.py:296
-msgid "Equipment Page"
-msgstr "Equipment Page"
-
-#: src/__editor_setup.py:305
-msgid "Education Title"
-msgstr "Education Title"
-
-#: src/__editor_setup.py:309
-msgid "Degree"
-msgstr "Degree"
-
-#: src/__editor_setup.py:310
-msgid "Field"
-msgstr "Field"
-
-#: src/__editor_setup.py:311
-msgid "Institution"
-msgstr "Institution"
-
-#: src/__editor_setup.py:312
-msgid "Field & Degree Name"
-msgstr "Field & Degree Name"
-
-#: src/__editor_setup.py:315 src/__editor_setup.py:323
-msgid "Education"
-msgstr "Education"
-
-#: src/__editor_setup.py:319
-msgid "Education List"
-msgstr "Education List"
-
-#: src/__editor_setup.py:327
-msgid "Work Title"
-msgstr "Work Title"
-
-#: src/__editor_setup.py:333
-msgid "Position"
-msgstr "Position"
-
-#: src/__editor_setup.py:334
-msgid "Duration"
-msgstr "Duration"
-
-#: src/__editor_setup.py:337 src/__editor_setup.py:345
-msgid "Work Experience"
-msgstr "Work Experience"
-
-#: src/__editor_setup.py:341
-msgid "Work Experience List"
-msgstr "Work Experience List"
-
-#: src/__editor_setup.py:349
-msgid "Bio Section"
-msgstr "Bio Section"
-
-#: src/__editor_setup.py:360 src/__editor_setup.py:375
-msgid "All"
-msgstr "All"
-
-#: src/__editor_setup.py:363 src/__editor_setup.py:382
-msgid "Filter"
-msgstr "Filter"
-
-#: src/__editor_setup.py:368
-msgid "Members Page"
-msgstr "Members Page"
-
-#: src/__editor_setup.py:376
-msgid "Keyword"
-msgstr "Keyword"
-
-#: src/__editor_setup.py:377
-msgid "Placeholder"
-msgstr "Placeholder"
-
-#: src/__editor_setup.py:378 src/__editor_setup.py:396
-msgid "Year"
-msgstr "Year"
-
-#: src/__editor_setup.py:379 src/__editor_setup.py:419
+#: src/__editor_setup.py:242 src/__editor_setup.py:402
+#: src/__editor_setup.py:442
 msgid "Tag"
 msgstr "Tag"
 
-#: src/__editor_setup.py:388
-msgid "Paper Title"
-msgstr "Paper Title"
-
-#: src/__editor_setup.py:390
-msgid "Author"
-msgstr "Author"
-
-#: src/__editor_setup.py:392
-msgid "Authors"
-msgstr "Authors"
-
-#: src/__editor_setup.py:394
-msgid "Journal"
-msgstr "Journal"
-
-#: src/__editor_setup.py:395
-msgid "Month"
-msgstr "Month"
-
-#: src/__editor_setup.py:397
-msgid "Volume"
-msgstr "Volume"
-
-#: src/__editor_setup.py:398
-msgid "Pages"
-msgstr "Pages"
-
-#: src/__editor_setup.py:402
-msgid "Paper Link"
-msgstr "Paper Link"
-
-#: src/__editor_setup.py:414
-msgid "Color"
-msgstr "Color"
-
-#: src/__editor_setup.py:423
+#: src/__editor_setup.py:245 src/__editor_setup.py:446
 msgid "Tags"
 msgstr "Tags"
 
-#: src/__editor_setup.py:427
+#: src/__editor_setup.py:250
+msgid "Research Item"
+msgstr "Research Item"
+
+#: src/__editor_setup.py:254
+msgid "Research List"
+msgstr "Research List"
+
+#: src/__editor_setup.py:258
+msgid "Research Section"
+msgstr "Research Section"
+
+#: src/__editor_setup.py:274
+msgid "Activity Section"
+msgstr "Activity Section"
+
+#: src/__editor_setup.py:279
+msgid "Home Page"
+msgstr "Home Page"
+
+#: src/__editor_setup.py:297
+msgid "Slideshow Section"
+msgstr "Slideshow Section"
+
+#: src/__editor_setup.py:307
+msgid "Equipment List"
+msgstr "Equipment List"
+
+#: src/__editor_setup.py:318
+msgid "Equipment Page"
+msgstr "Equipment Page"
+
+#: src/__editor_setup.py:327
+msgid "Education Title"
+msgstr "Education Title"
+
+#: src/__editor_setup.py:331
+msgid "Degree"
+msgstr "Degree"
+
+#: src/__editor_setup.py:332
+msgid "Field"
+msgstr "Field"
+
+#: src/__editor_setup.py:333
+msgid "Institution"
+msgstr "Institution"
+
+#: src/__editor_setup.py:334
+msgid "Field & Degree Name"
+msgstr "Field & Degree Name"
+
+#: src/__editor_setup.py:337 src/__editor_setup.py:345
+msgid "Education"
+msgstr "Education"
+
+#: src/__editor_setup.py:341
+msgid "Education List"
+msgstr "Education List"
+
+#: src/__editor_setup.py:349
+msgid "Work Title"
+msgstr "Work Title"
+
+#: src/__editor_setup.py:355
+msgid "Position"
+msgstr "Position"
+
+#: src/__editor_setup.py:356
+msgid "Duration"
+msgstr "Duration"
+
+#: src/__editor_setup.py:359 src/__editor_setup.py:367
+msgid "Work Experience"
+msgstr "Work Experience"
+
+#: src/__editor_setup.py:363
+msgid "Work Experience List"
+msgstr "Work Experience List"
+
+#: src/__editor_setup.py:371
+msgid "Bio Section"
+msgstr "Bio Section"
+
+#: src/__editor_setup.py:383 src/__editor_setup.py:398
+msgid "All"
+msgstr "All"
+
+#: src/__editor_setup.py:386 src/__editor_setup.py:405
+msgid "Filter"
+msgstr "Filter"
+
+#: src/__editor_setup.py:391
+msgid "Members Page"
+msgstr "Members Page"
+
+#: src/__editor_setup.py:399
+msgid "Keyword"
+msgstr "Keyword"
+
+#: src/__editor_setup.py:400
+msgid "Placeholder"
+msgstr "Placeholder"
+
+#: src/__editor_setup.py:401 src/__editor_setup.py:419
+#: src/__editor_setup.py:527 src/__editor_setup.py:541
+msgid "Year"
+msgstr "Year"
+
+#: src/__editor_setup.py:411
+msgid "Paper Title"
+msgstr "Paper Title"
+
+#: src/__editor_setup.py:413
+msgid "Author"
+msgstr "Author"
+
+#: src/__editor_setup.py:415
+msgid "Authors"
+msgstr "Authors"
+
+#: src/__editor_setup.py:417
+msgid "Journal"
+msgstr "Journal"
+
+#: src/__editor_setup.py:418 src/__editor_setup.py:528
+#: src/__editor_setup.py:542
+msgid "Month"
+msgstr "Month"
+
+#: src/__editor_setup.py:420
+msgid "Volume"
+msgstr "Volume"
+
+#: src/__editor_setup.py:421
+msgid "Pages"
+msgstr "Pages"
+
+#: src/__editor_setup.py:425
+msgid "Paper Link"
+msgstr "Paper Link"
+
+#: src/__editor_setup.py:437
+msgid "Color"
+msgstr "Color"
+
+#: src/__editor_setup.py:450
 msgid "Publication"
 msgstr "Publication"
 
-#: src/__editor_setup.py:431
+#: src/__editor_setup.py:454
 msgid "Publication List"
 msgstr "Publication List"
 
-#: src/__editor_setup.py:435
+#: src/__editor_setup.py:458
 msgid "Publications Page"
 msgstr "Publications Page"
 
-#: src/__editor_setup.py:444
+#: src/__editor_setup.py:467
 msgid "Contact Info"
 msgstr "Contact Info"
 
-#: src/__editor_setup.py:453
+#: src/__editor_setup.py:476
 msgid "GitHub"
 msgstr "GitHub"
 
-#: src/__editor_setup.py:457
+#: src/__editor_setup.py:480
 msgid "Social Media"
 msgstr "Social Media"
 
-#: src/__editor_setup.py:470
+#: src/__editor_setup.py:493
 msgid "URL"
 msgstr "URL"
 
-#: src/__editor_setup.py:478
+#: src/__editor_setup.py:501
 msgid "Links"
 msgstr "Links"
 
-#: src/__editor_setup.py:482
+#: src/__editor_setup.py:505
 msgid "Useful Links"
 msgstr "Useful Links"
 
-#: src/__editor_setup.py:487
+#: src/__editor_setup.py:510
 msgid "Footer"
 msgstr "Footer"
 
-#: src/__editor_setup.py:489
+#: src/__editor_setup.py:512
 msgid "Copyright"
 msgstr "Copyright"
+
+#: src/__editor_setup.py:515
+msgid "Format"
+msgstr "Format"
+
+#: src/__editor_setup.py:516
+msgid "Subformat"
+msgstr "Subformat"
+
+#: src/__editor_setup.py:517
+msgid "Trimming"
+msgstr "Trimming"
+
+#: src/__editor_setup.py:520
+msgid "Title Format"
+msgstr "Title Format"
+
+#: src/__editor_setup.py:524
+msgid "Default Timezone (minutes)"
+msgstr "Default Timezone (minutes)"
+
+#: src/__editor_setup.py:529 src/__editor_setup.py:543
+msgid "Day"
+msgstr "Day"
+
+#: src/__editor_setup.py:530 src/__editor_setup.py:544
+msgid "Hour"
+msgstr "Hour"
+
+#: src/__editor_setup.py:531 src/__editor_setup.py:545
+msgid "Minute"
+msgstr "Minute"
+
+#: src/__editor_setup.py:532 src/__editor_setup.py:546
+msgid "Second"
+msgstr "Second"
+
+#: src/__editor_setup.py:533
+msgid "Timezone"
+msgstr "Timezone"
+
+#: src/__editor_setup.py:536
+msgid "Datetime Parser"
+msgstr "Datetime Parser"
+
+#: src/__editor_setup.py:547
+msgid "Microsecond"
+msgstr "Microsecond"
+
+#: src/__editor_setup.py:548
+msgid "Year & Month"
+msgstr "Year & Month"
+
+#: src/__editor_setup.py:549
+msgid "Month & Day"
+msgstr "Month & Day"
+
+#: src/__editor_setup.py:550
+msgid "Year, Month & Day"
+msgstr "Year, Month & Day"
+
+#: src/__editor_setup.py:553
+msgid "Datetime Formatter"
+msgstr "Datetime Formatter"
+
+#: src/__editor_setup.py:558
+msgid "Datetime Settings"
+msgstr "Datetime Settings"

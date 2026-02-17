@@ -4,9 +4,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: 1.0\n"
-"POT-Creation-Date: 2026-02-16 20:42+0800\n"
-"PO-Revision-Date: 2026-02-16 20:56+0800\n"
+"Project-Id-Version: 1.1.0\n"
+"POT-Creation-Date: 2026-02-17 12:23+0800\n"
+"PO-Revision-Date: 2026-02-17 12:35+0800\n"
 "Last-Translator: Wang, Zheng=Jie <axisflow@hotmail.com>\n"
 "Language-Team: Axisflow <axisflow@hotmail.com>\n"
 "MIME-Version: 1.0\n"
@@ -16,90 +16,102 @@ msgstr ""
 
 
 
-#: src/welcome.py:34
+#: src/welcome.py:36
 msgid "Initial Setup"
 msgstr "初始設定"
 
-#: src/welcome.py:53
-msgid "Welcome to NTUST CT Lab Asset Editor!"
-msgstr "歡迎來到 NTUST CT Lab 資產編輯器！"
-
-#: src/welcome.py:58
+#: src/welcome.py:61
 msgid "Display Language: "
 msgstr "顯示語言："
 
-#: src/welcome.py:75
+#: src/welcome.py:78
 msgid "Clone Project From: "
 msgstr "從哪裡下載專案："
 
-#: src/welcome.py:82
+#: src/welcome.py:85
 msgid "Clone Project To: "
 msgstr "下載專案到："
 
-#: src/welcome.py:87
+#: src/welcome.py:90
 msgid "Committer Email: "
 msgstr "提交者電子郵件："
 
-#: src/welcome.py:94
+#: src/welcome.py:98
 msgid "Committer Name: "
 msgstr "提交者姓名："
 
-#: src/welcome.py:100
+#: src/welcome.py:105
 msgid "Open"
 msgstr "開啟"
 
-#: src/welcome.py:134 src/welcome.py:142
+#: src/welcome.py:118
+msgid "Version: "
+msgstr "版本："
+
+#: src/welcome.py:134
+msgid "Hello, <a href='mailto:{email}'>{name}</a>! Welcome to NTUST CT Lab Asset Editor!"
+msgstr "您好，<a href='mailto:{email}'>{name}</a>！歡迎來到國立臺灣科技大學碳技術實驗室的資產編輯器！"
+
+#: src/welcome.py:136
+msgid "Hello, {name}! Welcome to NTUST CT Lab Asset Editor!"
+msgstr "您好，{name}！歡迎來到國立臺灣科技大學碳技術實驗室的資產編輯器！"
+
+#: src/welcome.py:138
+msgid "Welcome to NTUST CT Lab Asset Editor!"
+msgstr "歡迎來到國立臺灣科技大學碳技術實驗室的資產編輯器！"
+
+#: src/welcome.py:163 src/welcome.py:171
 msgid "Clone Failed"
 msgstr "下載失敗"
 
-#: src/welcome.py:135
+#: src/welcome.py:164
 msgid "Failed to clone the repository. Please check the URL and your network connection."
-msgstr "無法下載儲存庫。請檢查 URL 和您的網絡連接。"
+msgstr "無法下載儲存庫。請檢查網址和您的網絡。"
 
-#: src/welcome.py:142
+#: src/welcome.py:171
 msgid "Failed to clone the repository."
 msgstr "無法下載儲存庫。"
 
-#: src/welcome.py:168
+#: src/welcome.py:197
 msgid "No Repository URL"
-msgstr "沒有儲存庫 URL"
+msgstr "沒有儲存庫網址"
 
-#: src/welcome.py:168
+#: src/welcome.py:197
 msgid "Please enter a repository URL first."
-msgstr "請先輸入儲存庫 URL。"
+msgstr "請先輸入儲存庫網址。"
 
-#: src/welcome.py:173
+#: src/welcome.py:202
 msgid "No Project Location"
 msgstr "沒有專案位置"
 
-#: src/welcome.py:173
+#: src/welcome.py:202
 msgid "Please enter a project location first."
 msgstr "請先輸入專案位置。"
 
-#: src/welcome.py:178
+#: src/welcome.py:207
 msgid "No Committer Email"
 msgstr "沒有提交者電子郵件"
 
-#: src/welcome.py:178
+#: src/welcome.py:207
 msgid "Please enter a committer email first."
 msgstr "請先輸入提交者電子郵件。"
 
-#: src/welcome.py:183
+#: src/welcome.py:212
 msgid "No Committer Name"
 msgstr "沒有提交者姓名"
 
-#: src/welcome.py:183
+#: src/welcome.py:212
 msgid "Please enter a committer name first."
 msgstr "請先輸入提交者姓名。"
 
-#: src/welcome.py:193
+#: src/welcome.py:222
 msgid "Cloning repository..."
 msgstr "正在下載儲存庫..."
 
-#: src/welcome.py:205
+#: src/welcome.py:234
 msgid "Invalid Project Location"
 msgstr "無效的專案位置"
 
-#: src/welcome.py:206
+#: src/welcome.py:235
 msgid "The specified project location does not contain a valid Git repository with the specified remote URL."
-msgstr "指定的專案位置不包含有效的 Git 儲存庫，且沒有指定的遠端 URL。"
+msgstr "指定的專案位置不包含有效的 Git 儲存庫，且沒有指定的遠端網址。"

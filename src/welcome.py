@@ -1,5 +1,5 @@
 from typing import Optional
-import sys
+import sys, webbrowser
 
 from PySide6.QtCore import (Qt, QProcess, Slot, )
 from PySide6.QtGui import (QPixmap, )
@@ -14,10 +14,12 @@ from PySide6.QtWidgets import (
     QComboBox,
     QProgressBar,
     QMessageBox,
+    QStatusBar,
 )
 
 
 from .settings import *
+from .settings import __version__
 from .asset_editor import AssetEditorWindow
 
 l10n = load_localization("welcome")
@@ -50,9 +52,10 @@ class WelcomeWindow(QMainWindow):
         icon_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
         layout.addWidget(icon_label, 1, 0, 1, 3)
 
-        welcome_label = QLabel(_("Welcome to NTUST CT Lab Asset Editor!"))
-        welcome_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-        layout.addWidget(welcome_label, 2, 0, 1, 3, alignment=Qt.AlignmentFlag.AlignTop)
+        self.welcome_label = QLabel()
+        self.welcome_label.linkActivated.connect(self.__on_email_link_clicked)
+        self.welcome_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
+        layout.addWidget(self.welcome_label, 2, 0, 1, 3, alignment=Qt.AlignmentFlag.AlignTop)
 
         # display language selection
         display_language_label = QLabel(_("Display Language: "))
@@ -89,17 +92,20 @@ class WelcomeWindow(QMainWindow):
         self.committer_email_edit = QLineEdit(
             text=get_setting("git", "user_email", get_git_config("user.email", None, default="")),
         )
+        self.committer_email_edit.textChanged.connect(self.__change_hello_text)
         layout.addWidget(self.committer_email_edit, 7, 1, 1, 2)
 
         commiter_name_label = QLabel(_("Committer Name: "))
         layout.addWidget(commiter_name_label, 8, 0, alignment=Qt.AlignmentFlag.AlignRight)
         self.committer_name_edit = QLineEdit(
             text=get_setting("git", "user_name", get_git_config("user.name", None, default="")),
-            )
+        )
+        self.committer_name_edit.textChanged.connect(self.__change_hello_text)
         layout.addWidget(self.committer_name_edit, 8, 1)
         project_open_button = QPushButton(_("Open"))
         project_open_button.clicked.connect(self.__on_open_project_location_clicked)
         layout.addWidget(project_open_button, 8, 2)
+        self.__change_hello_text()
 
         self.clone_progress = QProgressBar(
             minimum=0, maximum=0, textVisible=True, alignment=Qt.AlignmentFlag.AlignCenter,
@@ -107,12 +113,35 @@ class WelcomeWindow(QMainWindow):
         layout.addWidget(self.clone_progress, 9, 0, 1, 3)
         self.clone_progress.hide()
 
+        # display application version
+        __status_bar = QStatusBar(sizeGripEnabled=False, )
+        __status_bar.addPermanentWidget(QLabel(f"{_('Version: ')}{__version__}"))
+        self.setStatusBar(__status_bar)
+
         self.clone_process = QProcess(self)
         self.clone_process.setProcessChannelMode(QProcess.ProcessChannelMode.MergedChannels)
         self.clone_process.finished.connect(self.__on_clone_finished, )
         self.clone_process.errorOccurred.connect(self.__on_clone_error, )
         self.clone_process.readyReadStandardOutput.connect(self.__on_clone_ready_read, )
         self.clone_process.setProgram("git")
+
+    @Slot(str, )
+    def __change_hello_text(self, t=None):
+        email = self.committer_email_edit.text().strip()
+        name = self.committer_name_edit.text().strip()
+
+        if name and email:
+            msg = _("Hello, <a href='mailto:{email}'>{name}</a>! Welcome to NTUST CT Lab Asset Editor!").format(name=name, email=email)
+        elif name:
+            msg = _("Hello, {name}! Welcome to NTUST CT Lab Asset Editor!").format(name=name)
+        else:
+            msg = _("Welcome to NTUST CT Lab Asset Editor!")
+
+        self.welcome_label.setText(msg)
+
+    @Slot(str, )
+    def __on_email_link_clicked(self, link: str):
+        webbrowser.open(link)
 
     @Slot(int, QProcess.ExitStatus, )
     def __on_clone_finished(self, exitCode: int, exitStatus: QProcess.ExitStatus):

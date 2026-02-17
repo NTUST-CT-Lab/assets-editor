@@ -1,1 +1,18 @@
-from .settings import *
+from .settings import (
+    __version__,
+    parseGitProgress,
+    get_available_localizations,
+    get_icon_path,
+    get_git_config,
+    get_localization,
+    get_localization_names,
+    get_localization_path,
+    get_repository_url,
+    get_setting,
+    get_settings,
+    get_temporary_path,
+    load_localization,
+    set_git_config,
+    set_localization,
+    set_setting,
+)

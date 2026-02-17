@@ -1,13 +1,11 @@
-import os, sys
-import webbrowser
-import polib
+import os, sys, webbrowser, polib
 
-from PySide6.QtCore import Qt, QProcess
+from PySide6.QtCore import QProcess
 from PySide6.QtGui import QPixmap
-from PySide6.QtWidgets import QApplication, QMessageBox, QWidget
+from PySide6.QtWidgets import QApplication, QMessageBox
 
 
-from src.settings import load_localization
+from src.settings import load_localization, get_icon_path
 from src.splash import SplashScreen
 from src.welcome import WelcomeWindow
 
@@ -25,10 +23,7 @@ def check_git_installation():
         if not process.waitForStarted() or not process.waitForFinished():
             return False
         
-        if process.exitStatus() == QProcess.ExitStatus.NormalExit and process.exitCode() == 0:
-            return True
-        else:
-            return False
+        return process.exitStatus() == QProcess.ExitStatus.NormalExit and process.exitCode() == 0
     except Exception:
         return False
 
@@ -36,7 +31,7 @@ if __name__ == "__main__":
 
     # create application instance
     app = QApplication(sys.argv)
-    splash = SplashScreen(QPixmap("assets/splash.png"))
+    splash = SplashScreen(QPixmap(get_icon_path()))
     splash.show(1000)
     # convert all .po files in the l10n directory to .mo files
     splash.changeStatus(_("Loading localization"))
@@ -70,7 +65,7 @@ if __name__ == "__main__":
     
     splash.changeStatus(_("Starting application"))
     splash.changePercentage(75)
-    welcome = WelcomeWindow(windowIcon=QPixmap("assets/splash.png"), )
+    welcome = WelcomeWindow(windowIcon=QPixmap(get_icon_path()), )
     welcome.show()
     splash.changeStatus(_("Waiting"))
     splash.changePercentage(95)
