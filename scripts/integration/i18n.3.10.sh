@@ -1,3 +1,6 @@
+#!/bin/sh
+# Windows and Linux can run this script to update the submodules 2> nul
+# to the latest commit on the master branch.                     2> nul
 
 set PYTHONUTF8=1
 set PYTHONIOENCODING=utf-8
