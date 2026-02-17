@@ -5,9 +5,9 @@ from PySide6.QtGui import QPixmap
 from PySide6.QtWidgets import QApplication, QMessageBox
 
 
-from src.settings import load_localization, get_icon_path
-from src.splash import SplashScreen
-from src.welcome import WelcomeWindow
+from sources.settings import load_localization, get_icon_path
+from sources.splash import SplashScreen
+from sources.welcome import WelcomeWindow
 
 l10n = load_localization("app")
 _ = l10n.gettext
